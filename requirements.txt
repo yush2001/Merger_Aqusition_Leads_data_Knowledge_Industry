@@ -1,0 +1,6 @@
+# ── Python dependencies ───────────────────────────────────────────────────────
+requests>=2.31.0          # HTTP requests for FL and NC (requests-based scrapers)
+beautifulsoup4>=4.12.0    # HTML parsing
+lxml>=4.9.0               # Fast HTML/XML parser backend for BeautifulSoup
+playwright>=1.42.0        # Browser automation for JS-heavy portals (GA,VA,TX,MD,DC,SC,TN,KY)
+openpyxl>=3.1.2           # Excel file creation and editing
